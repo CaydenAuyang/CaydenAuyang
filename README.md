@@ -10,15 +10,27 @@ Intern at Civic Exchange, a public policy think tank in Hong Kong. Its 25 years 
 
 ## Civic AI Club
 
-A student dev lab at Pomfret School (40+ members). School offices and local organizations bring us a problem, and a student team builds the tool and hands it over. We have eight cases this year. In October we delivered two: AutoPlanner, which pulls each study hall student's Canvas assignments into a planner Doc for the CLC Supported Study Hall, and Music Studio, a lesson and booking portal for the Music Department. I'm its Founder and President.
+A student dev lab at Pomfret School (40+ members). School offices and local organizations bring us a problem, and a student team builds the tool and hands it over. We have eight cases this year, and in October we delivered three of them. I'm its Founder and President.
+
+**Our proudest cases**
+
+- [AutoPlanner](https://github.com/CivicAIClub/case-a-clc-workflow): pulls each study hall student's Canvas assignments into a planner Doc for the CLC Supported Study Hall.
+- [Music Studio](https://github.com/CivicAIClub/case-b-music-studio): a lesson and booking portal for the Music Department.
+- [Project: Pomfret sorting](https://github.com/CivicAIClub/case-f-project-pomfret): helps Project: Pomfret decide which projects run and where each student goes. It counts interest, proposes groups and shows the reasons behind each placement for review.
 
 [Organization](https://github.com/CivicAIClub) · [Website](https://civicaiclub.github.io/)
 
 ## OurCityHealth
 
-A free dashboard that scores cities from what local news reports. So far it scores seven: Hong Kong, Shanghai, Shenzhen, Singapore, Tokyo, London and New York. This fall I'm running an independent study, Measuring What Matters, that tests whether the news actually tracks how Hong Kong, New York and London are doing.
+A free dashboard that scores cities from what local news reports. So far it scores seven: Hong Kong, Shanghai, Shenzhen, Singapore, Tokyo, London and New York.
 
 [Live demo](https://caydenauyang.github.io/OurCityHealth/) · [Code](https://github.com/CaydenAuyang/OurCityHealth)
+
+### Measuring What Matters
+
+My fall 2026 independent study, which tests the idea behind OurCityHealth: when a city's problems get worse, does public attention follow? It compares official statistics with local news coverage and Google search interest in Hong Kong, New York and London. The plan was pre-registered on GitHub before any outcome data were collected, and the repo says exactly what AI did.
+
+[Study, data and paper](https://github.com/CaydenAuyang/measuring-what-matters)
 
 ## AI Simply
 
@@ -34,6 +46,7 @@ A macOS agent that reads the screen with computer vision and OCR and uses a lang
 
 ## Smaller projects
 
+- [Amplitude Labs](https://caydenauyang.github.io/amplitude-labs/): our team's entry for Pomfret's Fall 2026 Hack-a-Thon, four interactive physics-engine labs for four departments (physics, music, world languages and statistics). I led the team of four and built the physics lab, Orbit Lab.
 - [Inferno Acoustic Map](https://caydenauyang.github.io/Inferno-Acoustic-Map/): an interactive map of how sound changes as Dante descends through Hell, from the noise of the Styx to the silence of Cocytus.
 - [Han Dynasty Jeopardy](https://caydenauyang.github.io/Han-Dynasty-Jeopardy/): a Jeopardy-style review game about the Han Dynasty, with a video explanation for each clue.
 - [STORM](https://github.com/CaydenAuyang/STORM): an audiovisual storm installation in Three.js that reacts to the sound and movement in the room through the microphone and webcam.
