@@ -10,7 +10,7 @@ Intern at Civic Exchange, a public policy think tank in Hong Kong. Its 25 years 
 
 ## Civic AI Club
 
-A student dev lab at Pomfret School (40+ members). School offices and local organizations bring us a problem, and a student team builds the tool and hands it over. We have eight cases this year, and in October we delivered three of them. I'm its Founder and President.
+A student dev lab at Pomfret School (40+ members). School offices and local organizations bring us a problem, and a student team builds the tool and hands it over. We have 9 cases so far, and we have already delivered 4 of them. I'm its Founder and President.
 
 **Our proudest cases**
 
@@ -22,13 +22,13 @@ A student dev lab at Pomfret School (40+ members). School offices and local orga
 
 ## OurCityHealth
 
-A free dashboard that scores cities from what local news reports. So far it scores seven: Hong Kong, Shanghai, Shenzhen, Singapore, Tokyo, London and New York.
+A free, non-commercial site where anyone can look up a city and see, issue by issue, what official statistics say, what local news covers and what people search for, side by side. A voice appears only where it passes public checks that are the same for every city, and no number on the site is written by a language model. It launched in December 2026 with 125 cities: 87 with official figures, 74 with search data and 7 with local news.
 
-[Live demo](https://caydenauyang.github.io/OurCityHealth/) · [Code](https://github.com/CaydenAuyang/OurCityHealth)
+[Live site](https://caydenauyang.github.io/OurCityHealth/) · [Code](https://github.com/CaydenAuyang/OurCityHealth)
 
 ### Measuring What Matters
 
-My fall 2026 independent study, which tests the idea behind OurCityHealth: when a city's problems get worse, does public attention follow? It compares official statistics with local news coverage and Google search interest in Hong Kong, New York and London. The plan was pre-registered on GitHub before any outcome data were collected, and the repo says exactly what AI did.
+My fall 2026 independent study, which tested the idea behind the first OurCityHealth: when a city's problems get worse, does public attention follow? It compares official statistics with local news coverage and Google search interest in Hong Kong, New York and London. The plan was pre-registered on GitHub before any outcome data were collected, and the repo says exactly what AI did. It found that news and searches move with the official figures only loosely, which is why OurCityHealth no longer scores cities from the news alone.
 
 [Study, data and paper](https://github.com/CaydenAuyang/measuring-what-matters)
 
