@@ -22,7 +22,7 @@ A student dev lab at Pomfret School (40+ members). School offices and local orga
 
 ## OurCityHealth
 
-A free, non-commercial site where anyone can look up a city and see, issue by issue, what official statistics say, what local news covers and what people search for, side by side. A voice appears only where it passes public checks that are the same for every city, and no number on the site is written by a language model. It launched in December 2026 with 125 cities: 87 with official figures, 74 with search data and 7 with local news.
+A free, non-commercial site where anyone can look up a city and see, issue by issue, what official statistics say, what local news covers and what people search for, side by side. A voice appears only where it passes public checks that are the same for every city, and no number on the site is written by a language model. It launched in December 2026 and covers 139 cities: 87 with official figures, 89 with search data and 7 with local news.
 
 [Live site](https://caydenauyang.github.io/OurCityHealth/) · [Code](https://github.com/CaydenAuyang/OurCityHealth)
 
